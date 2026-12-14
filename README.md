@@ -1,4 +1,4 @@
-# 🎯 Multi-Object Tracking (Çoklu Nesne Takibi)
+# 🎯 Multi-Object Tracking 
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/halukcansarioz/coklu-nesne-takibi/blob/main/Derin_%C3%96%C4%9Frenme_ve_Yapay_Sinir_A%C4%9Flar%C4%B1.ipynb)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -110,7 +110,7 @@ source = "data/sample_video.mp4"
 
 ## Project Structure
 ```text
-coklu-nesne-takibi/
+Multiple-Object-Tracking/
 ├── Derin_Öğrenme_ve_Yapay_Sinir_Ağları.ipynb   # Main notebook (Colab compatible)
 ├── requirements                                  # Python dependencies
 └── README.md                                     # Project documentation
