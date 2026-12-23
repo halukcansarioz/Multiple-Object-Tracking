@@ -8,6 +8,7 @@
 [![CI](https://github.com/halukcansarioz/Multiple-Object-Tracking/actions/workflows/ci.yml/badge.svg)](https://github.com/halukcansarioz/Multiple-Object-Tracking/actions/workflows/ci.yml)
 
 This project is a Computer Vision application developed to detect, assign identities to, and track multiple objects in video streams in real time.
+![Multiple Object Tracking Preview](Multiple-Object-Tracking.png)
 
 ## 📚 Table of Contents
 - [About the Project](#about-the-project)
