@@ -83,7 +83,7 @@ cd Multiple-Object-Tracking
 
 ### 2. Install the required libraries:
 ```bash
-pip install -r requirements
+pip install -r requirements.txt
 ```
 *(Note: If you want to use GPU support, make sure you install the CUDA versions of PyTorch.)*
 
@@ -112,7 +112,7 @@ source = "data/sample_video.mp4"
 ```text
 Multiple-Object-Tracking/
 ├── Derin_Öğrenme_ve_Yapay_Sinir_Ağları.ipynb   # Main notebook (Colab compatible)
-├── requirements                                  # Python dependencies
+├── requirements.txt                                  # Python dependencies
 └── README.md                                     # Project documentation
 ```
 
