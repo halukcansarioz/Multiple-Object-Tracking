@@ -131,12 +131,14 @@ Contributions, bug reports, and feature requests are welcome!
 ---
 
 <a name="contact"></a>
-## Contact
-**Haluk Can Sarıöz**
+## Author & Contact
 
-- GitHub: [@halukcansarioz](https://github.com/halukcansarioz)
-- Email: [halukcansarioz19@gmail.com](mailto:halukcansarioz19@gmail.com)
-- LinkedIn: [Haluk Can Sarıöz](https://www.linkedin.com/in/halukcansarioz)
+- **Haluk Can Sarıöz** — System & Test Engineer @ TÜBİTAK BİLGEM
+- **Portfolio:** [halukcansarioz.github.io](https://halukcansarioz.github.io/)
+- **LinkedIn:** [halukcan-sarıöz](https://www.linkedin.com/in/halukcan-sar%C4%B1%C3%B6z/)
+- **GitHub:** [@halukcansarioz](https://github.com/halukcansarioz)
+- **X:** [@OzHalukcan](https://x.com/OzHalukcan)
+- **Email:** [halukcansarioz19@gmail.com](mailto:halukcansarioz19@gmail.com)
 
 ---
 
